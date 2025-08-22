@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "799104682414",
+    "project_id": "radio-latam",
+    "storage_bucket": "radio-latam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799104682414:android:4c0813cd5063d90534203f",
+        "android_client_info": {
+          "package_name": "com.agr.radiolatam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLjMWt-aQc_o5xRAuE_9yiIVrriAhQ3sE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
